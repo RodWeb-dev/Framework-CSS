@@ -1,0 +1,113 @@
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--base-unit) * 1.5);
+    padding: 0 var(--base-unit);
+}
+
+label {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+input {
+    appearance: none;
+    font-size: 1.1rem;
+    padding: calc(var(--base-unit) / 2);
+    border-radius: calc(var(--base-unit) / 2);
+    border-width: 2px;
+}
+
+select {
+    appearance: none;
+    font-size: 1.1rem;
+    padding: calc(var(--base-unit) / 2);
+    border-radius: calc(var(--base-unit) / 2);
+    border-width: 2px;
+}
+
+body[data-theme=auto] input,
+body[data-theme=auto] select {
+    border-color: light-dark(var(--primary), var(--secondary));
+}
+
+body[data-theme=light] input,
+body[data-theme=light] select {
+    border-color: var(--primary);
+}
+
+body[data-theme=dark] input,
+body[data-theme=dark] select {
+    border-color: var(--secondary);
+}
+
+body[data-theme=auto] input:focus,
+body[data-theme=auto] select:focus {
+    outline: solid 2px light-dark(var(--secondary), var(--primary));
+}
+
+body[data-theme=light] input:focus,
+body[data-theme=light] select:focus {
+    outline: solid 2px var(--secondary);
+}
+
+body[data-theme=dark] input:focus,
+body[data-theme=dark] select:focus {
+    outline: solid 2px var(--primary);
+}
+
+form>button {
+    align-self: center;
+    width: max-content;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--base-unit) / 2);
+}
+
+#eye {
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    scale: 0.8;
+}
+
+@media screen and (min-width: 768px) {
+
+    form {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    #eye {
+        right: calc(var(--base-unit) * -2.5);
+        top: calc(var(--base-unit) * 2.2);
+        scale: 1;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+
+    form {
+        grid-column: span 5;
+        width: max-content;
+    }
+
+    .input-container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: calc(var(--base-unit) * 2);
+        align-items: center;
+    }
+
+    #eye {
+        right: calc(var(--base-unit) * -2.5);
+        top: calc(var(--base-unit) * 0.5);
+        scale: 1;
+    }
+}

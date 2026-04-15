@@ -1,0 +1,199 @@
+/* ===================== *
+ * Reset CSS RodWeb.dev  *
+ * 02/04/2026            *
+ * ===================== *
+ */
+
+/* --------------- *
+ * Modèle de boîte *
+ * --------------- *
+ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* -------- *
+ * Document *
+ * -------- *
+ */
+
+html {
+    color-scheme: light dark;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    text-rendering: optimizespeed;
+    overflow-wrap: break-word;
+
+}
+
+body {
+    min-height: 100dvh;
+    font-size: var(--base-unit);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ----- *
+ * Etats *
+ * ----- *
+ */
+
+::selection {
+    background-color: var(--primary);
+}
+
+body[data-theme=auto] ::selection {
+    color: light-dark(var(--primary), var(--primary));
+}
+
+body[data-theme=light] ::selection {
+    color: var(--light-2);
+}
+
+body[data-theme=dark] ::selection {
+    color: var(--dark-2);
+}
+
+:focus {
+    outline: none;
+}
+
+:focus-visible {
+    outline: 2px solid;
+    outline-offset: 2px;
+}
+
+:disabled {
+    opacity: 70%;
+    cursor: not-allowed;
+}
+
+/* ----- *
+ * Liens *
+ * ----- *
+ */
+
+a,
+a:active,
+a:visited {
+    appearance: none;
+}
+
+:target {
+    scroll-margin-block: 2rem;
+}
+
+/* ------ *
+ * Listes *
+ * ------ *
+ */
+
+ul,
+ol {
+    padding-inline-start: 1em;
+    list-style-position: outside;
+
+    & li {
+        margin-block: 0.1em;
+    }
+}
+
+/* ------ *
+ * Médias *
+ * ------ *
+ */
+
+img,
+picture,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+    display: block;
+}
+
+img,
+picture,
+table,
+td,
+blockquote,
+pre,
+code,
+input,
+textarea,
+select,
+video,
+svg,
+iframe {
+    max-width: 100%;
+}
+
+:where(img, picture):where(:not([src$=".svg"])) {
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+/* ----------- *
+ * Formulaires *
+ * ----------- *
+ */
+
+input,
+textarea,
+select {
+    background-color: transparent;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    vertical-align: middle;
+}
+
+label {
+    display: inline-block;
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+}
+
+textarea {
+    overflow: auto;
+    vertical-align: top;
+    white-space: pre-wrap;
+    resize: none;
+}
+
+/* --- *
+ * SVG *
+ * --- *
+ */
+
+svg:not([fill]) {
+    fill: currentcolor;
+}
+
+svg {
+    overflow: visible;
+}
+
+svg * {
+    transform-box: fill-box;
+}
