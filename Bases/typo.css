@@ -1,0 +1,94 @@
+/* ================================== *
+ * Typographie CSS RodWeb.dev         *
+ * 02/04/2026                         *
+ * Définition des tailles de textes,  *
+ * du gras et des hauteurs de lignes  *
+ * ================================== *
+ */
+
+/* ------------------------ *
+ * Définition des variables *
+ * ------------------------ *
+ */
+
+:root {
+    --p-size: var(--base);
+    --p-weight: 400;
+    --p-line: calc(var(var(--p-size)) * var(--ratio));
+    --h1-size: calc(var(var(--p-size)) * 2.6);
+    --h1-weight: 900;
+    --h1-line: calc(var(var(--h1-size)) * var(--ratio));
+    --h2-size: calc(var(var(--p-size)) * 2.3);
+    --h2-weight: 800;
+    --h2-line: calc(var(var(--h2-size)) * var(--ratio));
+    --h3-size: calc(var(var(--p-size)) * 1.7);
+    --h3-weight: 600;
+    --h4-line: calc(var(var(--h3-size)) * var(--ratio));
+    --h4-size: calc(var(var(--p-size)) * 1.5);
+    --h4-weight: 600;
+    --h3-line: calc(var(var(--h4-size)) * var(--ratio));
+    --h5-size: calc(var(var(--p-size)) * 1.3);
+    --h5-weight: 500;
+    --h5-line: calc(var(var(--h5-size)) * var(--ratio));
+    --h6-size: calc(var(var(--p-size)) * 1.2);
+    --h6-weight: 500;
+    --h6-line: calc(var(var(--h6-size)) * var(--ratio));
+}
+
+/* --------------------- *
+ * Définition des règles *
+ * --------------------- *
+ */
+
+p,
+a {
+    font-size: var(--p-size);
+    font-weight: var(--p-weight);
+    line-height: var(--p-line);
+    font-family: var(--text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--headline);
+}
+
+h1 {
+    font-size: var(--h1-size);
+    line-height: var(--h1-line);
+    font-weight: var(--h1-weight);
+}
+
+h2 {
+    font-size: var(--h2-size);
+    line-height: var(--h2-line);
+    font-weight: var(--h2-weight);
+}
+
+h3 {
+    font-size: var(--h3-size);
+    line-height: var(--h3-line);
+    font-weight: var(--h3-weight);
+}
+
+h4 {
+    font-size: var(--h4-size);
+    line-height: var(--h4-line);
+    font-weight: var(--h4-weight);
+}
+
+h5 {
+    font-size: var(--h5-size);
+    line-height: var(--h5-line);
+    font-weight: var(--h5-weight);
+}
+
+h6 {
+    font-size: var(--h6-size);
+    line-height: var(--h6-line);
+    font-weight: var(--h6-weight);
+}

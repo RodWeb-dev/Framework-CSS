@@ -1,0 +1,41 @@
+/* =================================== *
+ * App CSS RodWeb.dev                  *
+ * 02/04/2026                          *
+ * importations des fichiers de bases, * 
+ * des composants et du fichier        *
+ * styles.css                          *
+ * =================================== *
+ */
+
+@layer base, compoments, style;
+
+/* ----------------- *
+ * Fichiers de bases *
+ * ----------------- *
+ */
+
+@import 'config.css' layer(base);
+@import './Bases/reset.css' layer(base);
+@import './Bases/typo.css' layer(base);
+@import './Bases/layout.css' layer(base);
+@import './Bases/spacing.css' layer(base);
+
+/* ---------- *
+ * Composants *
+ * ---------- *
+ */
+
+@import './Compoments/_alerts.css' layer(compoments);
+@import './Compoments/_badges.css' layer(compoments);
+@import './Compoments/_buttons.css' layer(compoments);
+@import './Compoments/_cards.css' layer(compoments);
+@import './Compoments/_carousel.css' layer(compoments);
+@import './Compoments/_forms.css' layer(compoments);
+@import './Compoments' layer(compoments);
+
+/* ------------------------------ *
+ * Styles propres à l'application *
+ * ------------------------------ *
+ */
+
+@import './styles.css' layer(style);

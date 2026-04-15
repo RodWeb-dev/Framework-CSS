@@ -1,0 +1,437 @@
+/* ================================== *
+ * Utilities CSS RodWeb.dev           *
+ * 02/04/2026                         *
+ * Définition des margins, paddings   *
+ * et des gaps                        *
+ * ================================== *
+ */
+
+/* -------- *
+ * Position *
+ * -------- *
+ */
+
+.rel {
+    position: relative;
+}
+
+.abs {
+    position: absolute;
+}
+
+.sti {
+    position: sticky;
+}
+
+.z-10 {
+    z-index: 10;
+}
+
+.z-20 {
+    z-index: 20;
+}
+
+.z-30 {
+    z-index: 30;
+}
+
+.z-40 {
+    z-index: 40;
+}
+
+.top {
+    top: 0;
+}
+
+.top-5 {
+    top: 5dvh;
+}
+
+.top-10 {
+    top: 10dvh;
+}
+
+.bottom {
+    bottom: 0;
+}
+
+.bottom-5 {
+    bottom: 5dvh;
+}
+
+.bottom-10 {
+    bottom: 10dvh;
+}
+
+.left {
+    left: 0;
+}
+
+.left-5 {
+    left: 5dvw;
+}
+
+.left-10 {
+    left: 10dvw;
+}
+
+.right {
+    right: 0
+}
+
+.right-5 {
+    right: 5dvw
+}
+
+.right-10 {
+    right: 10dvw
+}
+
+@media screen and (min-width: 768px) {
+    .t\:top {
+        top: 0;
+    }
+
+    .t\:top-5 {
+        top: 5dvh;
+    }
+
+    .t\:top-10 {
+        top: 10dvh;
+    }
+
+    .t\:bottom {
+        bottom: 0;
+    }
+
+    .t\:bottom-5 {
+        bottom: 5dvh;
+    }
+
+    .t\:bottom-10 {
+        bottom: 10dvh;
+    }
+
+    .t\:left {
+        left: 0;
+    }
+
+    .t\:left-5 {
+        left: 5dvw;
+    }
+
+    .t\:left-10 {
+        left: 10dvw;
+    }
+
+    .t\:right {
+        right: 0
+    }
+
+    .t\:right-5 {
+        right: 5dvw
+    }
+
+    .t\:right-10 {
+        right: 10dvw
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .d\:top {
+        top: 0;
+    }
+
+    .d\:top-5 {
+        top: 5dvh;
+    }
+
+    .d\:top-10 {
+        top: 10dvh;
+    }
+
+    .d\:bottom {
+        bottom: 0;
+    }
+
+    .d\:bottom-5 {
+        bottom: 5dvh;
+    }
+
+    .d\:bottom-10 {
+        bottom: 10dvh;
+    }
+
+    .d\:left {
+        left: 0;
+    }
+
+    .d\:left-5 {
+        left: 5dvw;
+    }
+
+    .d\:left-10 {
+        left: 10dvw;
+    }
+
+    .d\:right {
+        right: 0
+    }
+
+    .d\:right-5 {
+        right: 5dvw
+    }
+
+    .d\:right-10 {
+        right: 10dvw
+    }
+}
+
+/* ---- *
+ * Flex *
+ * ---- *
+ */
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flex-nowrap {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.ju-start {
+    justify-content: flex-start;
+}
+
+.ju-center {
+    justify-content: center;
+}
+
+.ju-end {
+    justify-content: flex-end;
+}
+
+.ju-between {
+    justify-content: space-between;
+}
+
+.ju-around {
+    justify-content: space-around;
+}
+
+.ju-evenly {
+    justify-content: space-evenly;
+}
+
+.it-start {
+    align-items: flex-start;
+}
+
+.it-center {
+    align-items: center;
+}
+
+.it-end {
+    align-items: flex-end;
+}
+
+.it-stretch {
+    align-items: stretch;
+}
+
+.it-baseline {
+    align-items: baseline;
+}
+
+.grow-0 {
+    flex-grow: 0;
+}
+
+.grow-1 {
+    flex-grow: 1;
+}
+
+.shrink-0 {
+    flex-shrink: 0;
+}
+
+.shrink-1 {
+    flex-shrink: 1;
+}
+
+@media screen and (min-width: 768px) {
+    .t\:flex-row {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .t\:flex-col {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .t\:flex-wrap {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .t\:flex-nowrap {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .t\:ju-start {
+        justify-content: flex-start;
+    }
+
+    .t\:ju-center {
+        justify-content: center;
+    }
+
+    .t\:ju-end {
+        justify-content: flex-end;
+    }
+
+    .t\:ju-between {
+        justify-content: space-between;
+    }
+
+    .t\:ju-around {
+        justify-content: space-around;
+    }
+
+    .t\:ju-evenly {
+        justify-content: space-evenly;
+    }
+
+    .t\:it-start {
+        align-items: flex-start;
+    }
+
+    .t\:it-center {
+        align-items: center;
+    }
+
+    .t\:it-end {
+        align-items: flex-end;
+    }
+
+    .t\:it-stretch {
+        align-items: stretch;
+    }
+
+    .t\:it-baseline {
+        align-items: baseline;
+    }
+
+    .t\:grow-0 {
+        flex-grow: 0;
+    }
+
+    .t\:grow-1 {
+        flex-grow: 1;
+    }
+
+    .t\:shrink-0 {
+        flex-shrink: 0;
+    }
+
+    .t\:shrink-1 {
+        flex-shrink: 1;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .d\:flex-row {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .d\:flex-col {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .d\:flex-wrap {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .d\:flex-nowrap {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    .d\:ju-start {
+        justify-content: flex-start;
+    }
+
+    .d\:ju-center {
+        justify-content: center;
+    }
+
+    .d\:ju-end {
+        justify-content: flex-end;
+    }
+
+    .d\:ju-between {
+        justify-content: space-between;
+    }
+
+    .d\:ju-around {
+        justify-content: space-around;
+    }
+
+    .d\:ju-evenly {
+        justify-content: space-evenly;
+    }
+
+    .d\:it-start {
+        align-items: flex-start;
+    }
+
+    .d\:it-center {
+        align-items: center;
+    }
+
+    .d\:it-end {
+        align-items: flex-end;
+    }
+
+    .d\:it-stretch {
+        align-items: stretch;
+    }
+
+    .d\:it-baseline {
+        align-items: baseline;
+    }
+
+    .d\:grow-0 {
+        flex-grow: 0;
+    }
+
+    .d\:grow-1 {
+        flex-grow: 1;
+    }
+
+    .d\:shrink-0 {
+        flex-shrink: 0;
+    }
+
+    .d\:shrink-1 {
+        flex-shrink: 1;
+    }
+}

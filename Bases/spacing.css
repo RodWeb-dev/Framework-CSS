@@ -1,0 +1,382 @@
+/* ================================== *
+ * Spacing CSS RodWeb.dev             *
+ * 02/04/2026                         *
+ * Définition des margins, paddings   *
+ * et des gaps                        *
+ * ================================== *
+ */
+
+/* ---------------------- *
+ * Définition des margins *
+ * ---------------------- *
+ */
+
+.m-- {
+    margin: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.m- {
+    margin: calc(var(--base) / var(--space));
+}
+
+.m {
+    margin: var(--base);
+}
+
+.m\+ {
+    margin: calc(var(--base) * var(--space));
+}
+
+.m\+\+ {
+    margin: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.mx-- {
+    margin-left: calc(var(--base) / calc(var(--space) * 2));
+    margin-right: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.mx- {
+    margin-left: calc(var(--base) / var(--space));
+    margin-right: calc(var(--base) / var(--space));
+}
+
+.mx {
+    margin-left: var(--base);
+    margin-right: var(--base);
+}
+
+.mx\+ {
+    margin-left: calc(var(--base) * var(--space));
+    margin-right: calc(var(--base) * var(--space));
+}
+
+.mx\+\+ {
+    margin-left: calc(var(--base) * calc(var(--space) * 2));
+    margin-right: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.my-- {
+    margin-top: calc(var(--base) / calc(var(--space) * 2));
+    margin-bottom: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.my- {
+    margin-top: calc(var(--base) / var(--space));
+    margin-bottom: calc(var(--base) / var(--space));
+}
+
+.my {
+    margin-top: var(--base);
+    margin-bottom: var(--base);
+}
+
+.my\+ {
+    margin-top: calc(var(--base) * var(--space));
+    margin-bottom: calc(var(--base) * var(--space));
+}
+
+.my\+\+ {
+    margin-top: calc(var(--base) * calc(var(--space) * 2));
+    margin-bottom: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.mt-- {
+    margin-top: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.mt- {
+    margin-top: calc(var(--base) / var(--space));
+}
+
+.mt {
+    margin-top: var(--base);
+}
+
+.mt\+ {
+    margin-top: calc(var(--base) * var(--space));
+}
+
+.mt\+\+ {
+    margin-top: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.mb-- {
+    margin-bottom: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.mb- {
+    margin-bottom: calc(var(--base) / var(--space));
+}
+
+.mb {
+    margin-bottom: var(--base);
+}
+
+.mb\+ {
+    margin-bottom: calc(var(--base) * var(--space));
+}
+
+.mb\+\+ {
+    margin-bottom: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.ml-- {
+    margin-left: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.ml- {
+    margin-left: calc(var(--base) / var(--space));
+}
+
+.ml {
+    margin-left: var(--base);
+}
+
+.ml\+ {
+    margin-left: calc(var(--base) * var(--space));
+}
+
+.ml\+\+ {
+    margin-left: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.mr-- {
+    margin-right: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.mr- {
+    margin-right: calc(var(--base) / var(--space));
+}
+
+.mr {
+    margin-right: var(--base);
+}
+
+.mr\+ {
+    margin-right: calc(var(--base) * var(--space));
+}
+
+.mr\+\+ {
+    margin-right: calc(var(--base) * calc(var(--space) * 2));
+}
+
+/* ----------------------- *
+ * Définition des paddings *
+ * ----------------------- *
+ */
+
+.p-- {
+    padding: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.p- {
+    padding: calc(var(--base) / var(--space));
+}
+
+.p {
+    padding: var(--base);
+}
+
+.p\+ {
+    padding: calc(var(--base) * var(--space));
+}
+
+.p\+\+ {
+    padding: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.px-- {
+    padding-left: calc(var(--base) / calc(var(--space) * 2));
+    padding-right: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.px- {
+    padding-left: calc(var(--base) / var(--space));
+    padding-right: calc(var(--base) / var(--space));
+}
+
+.px {
+    padding-left: var(--base);
+    padding-right: var(--base);
+}
+
+.px\+ {
+    padding-left: calc(var(--base) * var(--space));
+    padding-right: calc(var(--base) * var(--space));
+}
+
+.px\+\+ {
+    padding-left: calc(var(--base) * calc(var(--space) * 2));
+    padding-right: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.py-- {
+    padding-top: calc(var(--base) / calc(var(--space) * 2));
+    padding-bottom: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.py- {
+    padding-top: calc(var(--base) / var(--space));
+    padding-bottom: calc(var(--base) / var(--space));
+}
+
+.py {
+    padding-top: var(--base);
+    padding-bottom: var(--base);
+}
+
+.py\+ {
+    padding-top: calc(var(--base) * var(--space));
+    padding-bottom: calc(var(--base) * var(--space));
+}
+
+.py\+\+ {
+    padding-top: calc(var(--base) * calc(var(--space) * 2));
+    padding-bottom: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.pt-- {
+    padding-top: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.pt- {
+    padding-top: calc(var(--base) / var(--space));
+}
+
+.pt {
+    padding-top: var(--base);
+}
+
+.pt\+ {
+    padding-top: calc(var(--base) * var(--space));
+}
+
+.pt\+\+ {
+    padding-top: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.pb-- {
+    padding-bottom: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.pb- {
+    padding-bottom: calc(var(--base) / var(--space));
+}
+
+.pb {
+    padding-bottom: var(--base);
+}
+
+.pb\+ {
+    padding-bottom: calc(var(--base) * var(--space));
+}
+
+.pb\+\+ {
+    padding-bottom: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.pl-- {
+    padding-left: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.pl- {
+    padding-left: calc(var(--base) / var(--space));
+}
+
+.pl {
+    padding-left: var(--base);
+}
+
+.pl\+ {
+    padding-left: calc(var(--base) * var(--space));
+}
+
+.pl\+\+ {
+    padding-left: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.pr-- {
+    padding-right: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.pr- {
+    padding-right: calc(var(--base) / var(--space));
+}
+
+.pr {
+    padding-right: var(--base);
+}
+
+.pr\+ {
+    padding-right: calc(var(--base) * var(--space));
+}
+
+.pr\+\+ {
+    padding-right: calc(var(--base) * calc(var(--space) * 2));
+}
+
+/* ------------------- *
+ * Définition des gaps *
+ * ------------------- *
+ */
+
+.g-- {
+    gap: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.g- {
+    gap: calc(var(--base) / var(--space));
+}
+
+.g {
+    gap: var(--base);
+}
+
+.g\+ {
+    gap: calc(var(--base) * var(--space));
+}
+
+.g\+\+ {
+    gap: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.gx-- {
+    row-gap: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.gx- {
+    row-gap: calc(var(--base) / var(--space));
+}
+
+.gx {
+    row-gap: var(--base);
+}
+
+.gx\+ {
+    row-gap: calc(var(--base) * var(--space));
+}
+
+.gx\+\+ {
+    row-gap: calc(var(--base) * calc(var(--space) * 2));
+}
+
+.gy-- {
+    column-gap: calc(var(--base) / calc(var(--space) * 2));
+}
+
+.gy- {
+    column-gap: calc(var(--base) / var(--space));
+}
+
+.gy {
+    column-gap: var(--base);
+}
+
+.gy\+ {
+    column-gap: calc(var(--base) * var(--space));
+}
+
+.gy\+\+ {
+    column-gap: calc(var(--base) * calc(var(--space) * 2));
+}
